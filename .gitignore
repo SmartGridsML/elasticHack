@@ -1,0 +1,7 @@
+Plan.md
+start.txt
+.venv/
+.DS_Store
+.env
+.env.local
+.claude/

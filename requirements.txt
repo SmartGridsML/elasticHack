@@ -1,0 +1,6 @@
+elasticsearch[async]==8.*
+python-dotenv==1.*
+faker==33.*
+requests==2.*
+pydantic==2.*
+pydantic-settings==2.*
